@@ -87,6 +87,7 @@ button{
 
 <script>
 function openWish(){
+ document.getElementById("bgm").play();
  document.querySelector("button").style.display="none";
  document.querySelector("#message").style.display="block";
  document.querySelector(".card").style.animation="pop .6s";
@@ -109,6 +110,14 @@ setInterval(()=>{
  to{transform:scale(1);opacity:1}
 }
 </style>
+<audio id="bgm" loop>
+  <source src="snaptik_7625215219278564630_v3.mp3" type="audio/mpeg">
+</audio>
 
+<script>
+document.getElementById("openBtn").addEventListener("click", function(){
+  document.getElementById("bgm").play();
+});
+</script>
 </body>
 </html>
